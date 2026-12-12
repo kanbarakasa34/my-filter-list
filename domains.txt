@@ -106,4 +106,97 @@
 ||empire.io^
 ||trustdice.com^
 
+! ===== Online oripa (added 2026-12-12) =====
+||dopa-oripa.com^
+||iristoreca.com^
+||dokkan-toreca.jp^
+||cardshop-alpha.com^
+||sparkoripa.jp^
+||d-oripa.dmm.com^
+||oripa.toreca-rainbow.com^
+||oripastar.co.jp^
+||oripark.jp^
+
+! ===== Online kuji / online gacha / online crane =====
+||kujibikido.com^
+||scratch.dmm.com^
+||kuji.kotobukiya.co.jp^
+||onlinekujira.com^
+||onkure.dmm.com^
+||toreba.net^
+
+! ===== Public betting =====
+||kdreams.jp^
+||mbrace.or.jp^
+||oddspark.jp^
+||keiba.go.jp^
+
+! ===== Lottery / toto =====
+||takarakuji.rakuten.co.jp^
+
+! ===== Binary options =====
+||highlow.com^
+||highlow.net^
+||theoption.com^
+
+! ===== Crypto: Japanese exchanges =====
+||bitflyer.com^
+||coincheck.com^
+||bitbank.cc^
+||coin.z.com^
+||sbivc.co.jp^
+||bittrade.co.jp^
+||bitpoint.co.jp^
+||zaif.jp^
+||okj.com^
+||wallet.rakuten.co.jp^
+
+! ===== Crypto: overseas exchanges =====
+||binance.com^
+||binance.co.jp^
+||bybit.com^
+||mexc.com^
+||bitget.com^
+||okx.com^
+||kucoin.com^
+||gate.io^
+||gate.com^
+||htx.com^
+||kraken.com^
+||coinbase.com^
+||bingx.com^
+
+! ===== FX: Japanese (added 2026-12-12) =====
+||fx.dmm.com^
+||gaitame.com^
+||gaitameonline.com^
+||min-fx.jp^
+||lightfx.jp^
+||hirose-fx.co.jp^
+||jfx.co.jp^
+||sbifxt.co.jp^
+||gaikaex.com^
+||fxbroadnet.com^
+||m2j.co.jp^
+
+! ===== FX: overseas =====
+||xm.com^
+||xmtrading.com^
+||exness.com^
+||axiory.com^
+||titanfx.com^
+||fxgt.com^
+||bigboss-financial.com^
+||is6.com^
+||fbs.com^
+
+! ===== Pachinko / pachislot information =====
+||p-world.co.jp^
+||p-town.dmm.com^
+||1geki.jp^
+||pachiseven.jp^
+||pachinkovillage.com^
+||chonborista.com^
+||nana-press.com^
+
 ! ===== End of list =====
