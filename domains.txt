@@ -117,6 +117,10 @@
 ||oripastar.co.jp^
 ||oripark.jp^
 
+! ===== Online oripa (added 2026-12-12 user) =====
+||minnano-toreca.com^
+||min-ori.jp^
+
 ! ===== Online kuji / online gacha / online crane =====
 ||kujibikido.com^
 ||scratch.dmm.com^
