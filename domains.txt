@@ -316,4 +316,28 @@
 ||rurioripa.com^
 ||oripa-lewtore.com^
 
+! ===== Local (NAR) horse racing organizers (added 2026-12-12) =====
+||banei-keiba.or.jp^
+||hokkaidokeiba.net^
+||iwatekeiba.or.jp^
+||urawa-keiba.jp^
+||f-keiba.com^
+||tokyocitykeiba.com^
+||kawasaki-keiba.jp^
+||kanazawakeiba.com^
+||kasamatsu-keiba.com^
+||nagoyakeiba.com^
+||sonoda-himeji.jp^
+||keiba.or.jp^
+||sagakeiba.net^
+
+! ===== Horse racing information / tipster =====
+||jra-van.jp^
+||keibalab.jp^
+||umanity.jp^
+
+! ===== Boat / keirin information / tipster =====
+||boaters-boatrace.com^
+||kyoteibiyori.com^
+
 ! ===== End of list =====
