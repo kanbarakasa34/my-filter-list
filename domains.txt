@@ -1,0 +1,109 @@
+! Title: Japan Gambling & Speculative Services Blocklist
+! Description: Curated Japanese-facing gambling, public betting, lottery, online casino and online-oripa domains.
+! Format: AdGuard DNS filtering rules
+! Created: 2026-12-12
+! Scope: Domain-level blocking only. Review before deployment; this is a seed list, not exhaustive.
+!
+! NOTE:
+! - Each ||domain^ rule blocks the domain and its subdomains.
+! - Some parent domains also host non-gambling information/services. Blocking them may cause collateral breakage.
+! - Casino brand names in public reports are not always accompanied by verified current domains; only domains with a reasonably identifiable domain mapping are included.
+! - Mobile apps, alternate domains, mirrors, affiliate redirects, VPNs and DoH can bypass DNS-only lists.
+!
+! ===== Online oripa / online trading-card lottery =====
+||dopa-game.jp^
+||orikuji.com^
+||oripa.clove.jp^
+||oripa.ex-toreca.com^
+||oripanda.com^
+||oripaone.jp^
+||japan-toreca.com^
+||pengguinoripa.com^
+||pokeca.com^
+||orista.jp^
+||pokepa365.com^
+||toreca.io^
+||iris-toreca.com^
+||dokkantoreca.com^
+||oripa-freaks.com^
+||oripa-free.com^
+
+! ===== Japanese public betting: horse racing =====
+||ipat.jra.go.jp^
+||jra.jp^
+||jra.go.jp^
+||keiba.rakuten.co.jp^
+||spat4.jp^
+||oddspark.com^
+||netkeiba.com^
+||nankankeiba.com^
+
+! ===== Japanese public betting: keirin / boat / auto =====
+||keirin.jp^
+||winticket.jp^
+||chariloto.com^
+||tipstar.com^
+||gamboo.jp^
+||rakuten-kdreams.jp^
+||teleboat.jp^
+||boatrace.jp^
+||autorace.jp^
+||pist6.com^
+
+! ===== Lottery / sports lottery =====
+||takarakuji-official.jp^
+||toto-dream.com^
+||toto.rakuten.co.jp^
+||big.toto-dream.com^
+
+! ===== Online casinos / offshore casino and betting brands =====
+||verajohn.com^
+||yuugado.com^
+||mystino.com^
+||playojo.com^
+||casinosecret.com^
+||stake.com^
+||stake.games^
+||bet365.com^
+||1xbet.com^
+||beebet.com^
+||queencasino.com^
+||ramenbet.com^
+||konibet.com^
+||bons.com^
+||casino-wonder.com^
+||lucky-niki.com^
+||bitcasino.io^
+||eldoah.com^
+||casitabi.com^
+||ggpoker.com^
+||intercasino.com^
+||casino-x.com^
+||casinome.com^
+||casinosky.com^
+||joycasino.com^
+||shuffle.com^
+||trustdice.win^
+||sportsbet.io^
+||cloudbet.com^
+||roobet.com^
+||duelbits.com^
+||bc.game^
+||rainbet.com^
+||gamdom.com^
+||1win.com^
+||dafabet.com^
+||betway.com^
+||bwin.com^
+||williamhill.com^
+||jackbit.com^
+||vulkanvegas.com^
+||bitstarz.com^
+||winz.io^
+||casinoin.com^
+||bets.io^
+||bettilt.com^
+||empire.io^
+||trustdice.com^
+
+! ===== End of list =====
